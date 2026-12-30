@@ -1,8 +1,8 @@
 # Frander Centeno
 
-Full stack and mobile developer based in Costa Rica. I build web apps, mobile apps and data dashboards for small businesses and public institutions.
+Full stack and mobile developer based in Costa Rica. I build web and mobile apps end to end, and I test them before they ship.
 
-*Desarrollador full stack y móvil en Costa Rica. Construyo aplicaciones web, móviles y dashboards de datos.*
+*Desarrollador full stack y móvil en Costa Rica. Construyo apps web y móviles de punta a punta, y las pruebo antes de publicarlas.*
 
 **Portfolio:** https://frandercenteno.vercel.app
 
